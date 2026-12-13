@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "MoulayIlyes/Dashboad-goyim"
+    ]
+  },
+  "settings": {
+    "timezone": "Europe/Paris",
+    "account": "MoulayIlyes",
+    "channels": [
+      "https://www.youtube.com/@AloisNL",
+      "https://www.youtube.com/@fireb0rn"
+    ]
+  }
+}
