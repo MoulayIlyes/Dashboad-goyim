@@ -1,3 +1,10 @@
+<!-- dashboard-banner:start (kept up to date by the builds) -->
+<p align="center">
+  <a href="https://moulayilyes.github.io/Dashboad-goyim/"><img src="https://moulayilyes.github.io/Dashboad-goyim/banner.svg" alt="Open the dashboard" width="640"></a><br>
+  <a href="https://moulayilyes.github.io/Dashboad-goyim/"><b>https://moulayilyes.github.io/Dashboad-goyim/</b></a>
+</p>
+<!-- dashboard-banner:end -->
+
 # Dashboard starter
 
 Template for your own **GitHub dashboard**: a static site, hosted for free on GitHub Pages, about any public
